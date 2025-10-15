@@ -1,0 +1,43 @@
+
+**** Log file opened at 2025-07-31 12:07:01.319610 UTC+05:30 (India Standard Time), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 7, Compiled on Sep 19 2020 01:34:20
+ CPIC library: 753.2020.09.14 version 3, NI library: 40, Kernel Release: 753 Patch Level 711
+ Current working directory: C:\Users\ABHENA\Desktop\Scripts\Code\sap, Program: python
+ Hardware: PC with Windows NT 6x AMD64 Level 6 (Mod 79 Step 1), Operating_system: Windows NT 10.0
+ Hostname: SDSYGDMO00002, IP address: 192.168.113.19, IPv6 address: ::1
+
+2025-07-31 12:07:01.320156 [26468] >> Info entry
+	Did not find config file C:\Users\ABHENA\Desktop\Scripts\Code\sap\sapnwrfc.ini.
+
+**** Log file opened at 2025-07-31 12:30:00.814908 UTC+05:30 (India Standard Time), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 7, Compiled on Sep 19 2020 01:34:20
+ CPIC library: 753.2020.09.14 version 3, NI library: 40, Kernel Release: 753 Patch Level 711
+ Current working directory: C:\Users\ABHENA\Desktop\Scripts\Code\sap, Program: python
+ Hardware: PC with Windows NT 6x AMD64 Level 6 (Mod 79 Step 1), Operating_system: Windows NT 10.0
+ Hostname: SDSYGDMO00002, IP address: 192.168.113.19, IPv6 address: ::1
+
+2025-07-31 12:30:00.815340 [73664] >> Error entry
+	[Handle: 2068371686112	ConvID: 20137515	Target: riseeccdev	SysID: 	SysNr: 10	User: rfc1	Mandant: 300	Language: E	Codepage: 4103]
+	RfcABAPMessageException: Key: , Code: RFC_ABAP_MESSAGE, Message: 00024error during logon
+
+**** Log file opened at 2025-08-04 15:01:19.590317 UTC+05:30 (India Standard Time), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 7, Compiled on Sep 19 2020 01:34:20
+ CPIC library: 753.2020.09.14 version 3, NI library: 40, Kernel Release: 753 Patch Level 711
+ Current working directory: C:\Users\ABHENA\Desktop\Scripts\Code\sap, Program: python
+ Hardware: PC with Windows NT 6x AMD64 Level 6 (Mod 79 Step 1), Operating_system: Windows NT 10.0
+ Hostname: SDSYGDMO00002, IP address: 192.168.113.19, IPv6 address: ::1
+
+2025-08-04 15:01:19.592411 [65592] >> Error entry
+	[Handle: 1858364138224	ConvID: 92496421	Target: riseeccapp4	SysID: PR1	SysNr: 04	User: hammad	Mandant: 300	Language: E	Codepage: 4103]
+	RfcABAPMessageException: Key: , Code: RFC_ABAP_MESSAGE, Message: Name or password is incorrect (repeat logon)
+
+**** Log file opened at 2025-08-05 10:19:09.219641 UTC+05:30 (India Standard Time), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 7, Compiled on Sep 19 2020 01:34:20
+ CPIC library: 753.2020.09.14 version 3, NI library: 40, Kernel Release: 753 Patch Level 711
+ Current working directory: C:\Users\ABHENA\Desktop\Scripts\Code\sap, Program: python
+ Hardware: PC with Windows NT 6x AMD64 Level 6 (Mod 79 Step 1), Operating_system: Windows NT 10.0
+ Hostname: SDSYGDMO00002, IP address: 192.168.113.19, IPv6 address: ::1
+
+2025-08-05 10:19:09.220554 [60220] >> Error entry
+	[Handle: 1703818601584	ConvID: 62056956	Target: riseeccapp4	SysID: PR1	SysNr: 04	User: hammad	Mandant: 300	Language: E	Codepage: 4103]
+	RfcABAPMessageException: Key: , Code: RFC_ABAP_MESSAGE, Message: Name or password is incorrect (repeat logon)
